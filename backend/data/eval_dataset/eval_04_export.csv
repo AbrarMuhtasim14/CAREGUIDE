@@ -1,0 +1,2 @@
+invoice_number,invoice_date,supplier_name,customer_name,currency,subtotal,tax,total
+INV-EVAL-004,2026-11-18,Orbit Supplies,CareGuide Systems,EUR,300.00,30.00,330.00
